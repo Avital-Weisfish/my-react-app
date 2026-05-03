@@ -89,7 +89,7 @@ function App() {
       {gameState === 'gameover' && (
         <div className="game-over-container">
           <h1 className="game-over-title">GAME OVER</h1>
-          <p>חוזר לעורך בעוד רגע...</p>
+          <p>חוזר לעורך בעוד מספר רגעים...</p>
         </div>
       )}
     </div>
